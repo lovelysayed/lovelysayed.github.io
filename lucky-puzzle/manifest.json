@@ -1,0 +1,25 @@
+{
+  "background_color": "#1e1b4b",
+  "description": "FROM Mystery Edition \u2014 find every mistake hidden in 10 detailed picture puzzles set in the mysterious town.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "name": "Lucky Puzzle \u2014 FROM Mystery Edition",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Lucky Puzzle FROM",
+  "start_url": "./index.html",
+  "theme_color": "#7c3aed"
+}
